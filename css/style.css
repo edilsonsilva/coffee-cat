@@ -105,11 +105,74 @@ nav ul li a:hover{
 }
 
 main{
-    background-color: rgb(238, 197, 136);
+    background-color: rgb(255, 255, 255);
 }
+main h3{
+    font-family: "Birthstone";
+    font-size: 50pt;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+
+#cardapio-home{
+    display: flex;
+    justify-content: center;
+}
+#cardapio-home div{
+    width: 350px;
+    height: 400px;
+    margin: 30px;
+    text-align: center;
+    font-family: "Birthstone";
+    font-size: 30pt;
+    font-weight: bold;
+    color: rgb(54, 8, 8);
+    opacity: 0.8;
+    transition: ease 1s;
+
+}
+#cardapio-home div:hover{
+    opacity: 1;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+
+
+#cardapio-home div img{
+    width: 100%;
+    height: 300px;
+}
+
 footer{
     background-color: rgb(153, 179, 119);
 }
-
-
+#rodape{
+    display: flex;
+    justify-content: center;
+}
+#rodape div{
+    width: 400px;
+    margin: 30px;
+}
+#rodape div img{
+    width: 24px;
+    height: 24px;
+}
+#mapa iframe{
+    width: 100%;
+    height: 400px;
+}
+#rodape h3{
+    font-family: "Michroma";
+    font-size:15pt;
+    margin:10px
+}
+#rodape{
+    font-family: "arial";
+    font-size:12pt;
+    line-height: 30px;
+}
 

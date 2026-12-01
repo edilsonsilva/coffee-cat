@@ -1,3 +1,26 @@
+/* Carregar as fontes do projeto */
+@font-face{
+    font-family: "Michroma";
+    src: url("../fonts/michroma.ttf");
+    font-weight: normal;/*Se vai ficar negrito ou não*/
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Birthstone";
+    src: url("../fonts/birthstone.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Rocksdeath";
+    src: url("../fonts/rocksdeath.ttf");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* Retirar todas margens de todos os elementos
 html */
 *{
@@ -7,13 +30,30 @@ html */
 }
 
 header{
-    background-color: rgb(130, 189, 240);
+    /* background-color: rgb(130, 189, 240); */
+    
     /*Definindo a altura do header em 70 porcento da 
     tela que abre a página. Neste caso a tela do navegador
     desktop. vh(viewport | h height) */
     height: 80vh;
     text-align: center;
 }
+
+header video{
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100vw;
+    height: auto;
+    /* Vamos movimentar o video para trás dos objetos(links e imagens )
+    utilizaremos o comando z-index, que faz o empilhamento dos objetos html
+    */
+    z-index: -100;
+
+}
+
+
+
 h1{
     /*display(exibição) none(nenhum | nada)*/
     display: none;
@@ -29,12 +69,40 @@ nav ul{
     justify-content: center;
 }
 nav ul li{
-    margin-left: 5px;
-    margin-right: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+nav ul li a{
+    font-size: 15pt;/*Pt(pontos, unidade de medidas igual ao Word)*/
+    font-family: "Michroma";
+    text-decoration: none;
+    color:rgb(0, 0, 0);
+    transition: ease 1s;/*efeito de transição em um 1 segundo*/
+}
+/* Vamos aplicar um efeito de passagem de ponteiro de mouse sobre(hover)
+o link. */
+nav ul li a:hover{
+    color:rgb(14, 124, 219)
 }
 
-
-
+#slogan{
+    margin-top: 300px;
+}
+#slogan p{
+    font-family: "Birthstone";
+    font-size: 40pt;
+    text-align: left;
+    padding-left: 600px;
+}
+#slogan h2{
+    font-family: "Rocksdeath";
+    font-size: 60pt;
+    text-transform: uppercase;/*Colocar em letras maiúsculas*/
+    text-align: left;
+    padding-left: 600px;
+    letter-spacing: 10px;
+    color: rgba(29, 14, 14, 0.9);
+}
 
 main{
     background-color: rgb(238, 197, 136);
@@ -42,3 +110,6 @@ main{
 footer{
     background-color: rgb(153, 179, 119);
 }
+
+
+

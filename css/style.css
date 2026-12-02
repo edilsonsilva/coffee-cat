@@ -285,3 +285,13 @@ body{
     left: 0;
     z-index: -10;
 }
+
+/* ----------------- Formatação para a página cardapio */
+#cardapio{
+    height: 20vh;
+    background-image: url("../img/fundo2.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 0 -100px;
+
+}
